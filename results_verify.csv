@@ -1,0 +1,7 @@
+id,type,completed,sentences,citations,citation_validity,citation_support,coverage,said_no_evidence,steps,seconds,tokens,error
+q01,easy,True,6,6,1.0,1.0,1.0,False,7,77.2,10292,
+q02,easy,True,6,6,1.0,1.0,1.0,False,5,41.3,5495,
+q03,easy,True,6,6,1.0,1.0,1.0,False,7,65.2,8600,
+q04,easy,True,6,6,1.0,1.0,1.0,False,5,46.7,5995,
+q05,easy,True,6,6,1.0,1.0,1.0,False,5,33.6,4488,
+q18,no_evidence,True,0,0,,,,True,5,23.8,2803,

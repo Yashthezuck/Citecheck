@@ -1,0 +1,12 @@
+{
+  "mode": "noverify",
+  "questions_done": 6,
+  "questions_failed": 0,
+  "completion_rate": 1.0,
+  "citation_validity": 1.0,
+  "citation_support": 0.93,
+  "coverage": 1.0,
+  "avg_steps": 4.0,
+  "avg_seconds": 17.47,
+  "avg_tokens": 2856.67
+}

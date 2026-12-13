@@ -1,0 +1,22 @@
+[
+  {"id": "q01", "type": "easy", "question": "What methods reduce hallucination in retrieval-augmented generation?"},
+  {"id": "q02", "type": "easy", "question": "How effective is cognitive behavioural therapy for insomnia?"},
+  {"id": "q03", "type": "easy", "question": "What are the main off-target risks of CRISPR-Cas9 gene editing?"},
+  {"id": "q04", "type": "easy", "question": "Does remote work affect employee productivity?"},
+  {"id": "q05", "type": "easy", "question": "How do transformers handle long input sequences efficiently?"},
+  {"id": "q06", "type": "easy", "question": "What is the effect of microplastics on marine fish?"},
+  {"id": "q07", "type": "easy", "question": "Does mindfulness meditation reduce anxiety in adults?"},
+  {"id": "q08", "type": "easy", "question": "How accurate are large language models at medical question answering?"},
+  {"id": "q09", "type": "multi_part", "question": "How do mRNA vaccines work, and what are their most common side effects?"},
+  {"id": "q10", "type": "multi_part", "question": "What causes antibiotic resistance, and which strategies slow it down?"},
+  {"id": "q11", "type": "multi_part", "question": "How is federated learning used in healthcare, and what are its privacy limits?"},
+  {"id": "q12", "type": "multi_part", "question": "What drives urban heat islands, and do green roofs reduce them?"},
+  {"id": "q13", "type": "multi_part", "question": "How does social media use relate to teenage depression, and is the effect causal?"},
+  {"id": "q14", "type": "vague", "question": "What's new in battery research?"},
+  {"id": "q15", "type": "vague", "question": "Is AI good for education?"},
+  {"id": "q16", "type": "vague", "question": "What do we know about gut bacteria and the brain?"},
+  {"id": "q17", "type": "vague", "question": "How are robots used in farming?"},
+  {"id": "q18", "type": "no_evidence", "question": "Does moonlight exposure change the compile time of Rust programs?"},
+  {"id": "q19", "type": "no_evidence", "question": "What is the effect of listening to jazz on the tensile strength of steel?"},
+  {"id": "q20", "type": "no_evidence", "question": "How does the colour of a laptop affect the accuracy of its GPS?"}
+]
