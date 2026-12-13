@@ -1,0 +1,111 @@
+{
+  "question": "Does moonlight exposure change the compile time of Rust programs?",
+  "queries": [
+    "moonlight exposure Rust compile time",
+    "lunar cycle impact software compilation",
+    "moonlight effect Rust build performance"
+  ],
+  "papers": [
+    {
+      "id": "3e39a39a",
+      "title": "Rock-time (Vol. 4 in the FicSci Series)",
+      "year": 2026,
+      "abstract": "What is science communication? This collection, the fourth in the series, continues to argue that it can be creative writing aimed at the heart, rather than information directed to the mind."
+    },
+    {
+      "id": "abc656db",
+      "title": "Lunar Seismology: A Data and Instrumentation Review",
+      "year": 2020,
+      "abstract": "Several seismic experiments were deployed on the Moon by the astronauts during the Apollo missions. The experiments began in 1969 with Apollo 11, and continued with Apollo 12, 14, 15, 16 and 17. Instruments at Apollo 12, 14, 15, 16 and 17 remained operational until the final transmission in 1977. These remarkable experiments provide a valuable resource. Now is a good time to review this resource, since the InSight mission is returning seismic data from Mars, and seismic missions to the Moon and Europa are in development from different space agencies. We present an overview of the seismic data available from four sets of experiments on the Moon: the Passive Seismic Experiments, the Active Seismic Experiments, the Lunar Seismic Profiling Experiment and the Lunar Surface Gravimeter. For each of these, we outline the instrumentation and the data availability. We show examples of the different types of moonquakes, which are: artificial impacts, meteoroid strikes, shallow quakes (less than 200 km depth) and deep quakes (around 900 km depth). Deep quakes often occur in tight spatial clusters, and their seismic signals can therefore be stacked to improve the signal-to-noise ratio. We provide stacked deep moonquake signals from three independent sources in miniSEED format. We provide an arrival-time catalog compiled from six independent sources, as well as estimates of event time and location where available. We show statistics on the consistency between arrival-time picks from different operators. Moonquakes have a characteristic shape, where the energy rises slowly to a maximum, followed by an even longer decay time. We include a table of the times of arrival of the maximum energy $t_{\\max}$ t max and the coda quality factor $Q_{c}$ Q c. Finally, we outline minimum requirements for future lunar missions to the Moon. These requirements are particularly relevant to future missions which intend to share data with other agencies, and set out a path for an International Lunar Network, which can provide simultaneous multi-station observations on the Moon."
+    },
+    {
+      "id": "bbb92890",
+      "title": "Pervasive impact modification of pristine lunar clasts",
+      "year": 2025,
+      "abstract": "Lunar rock fragments, particularly those deemed pristine, have long been considered vital records of the Moon's formation and magmatic evolution. These fragments were thought to have largely escaped the Moon's intense impact history, offering a window into the early lunar crust. However, the concept of \"pristine\" is increasingly debated, as traditional criteria for identifying pristine samples-based on texture, mineral content, and siderophile element abundances-may overlook the extensive effects of impact reworking. In this study, we apply a novel high-resolution geochemical and experimental approach, linking zircon Al content to parent melt composition, to critically assess lunar samples. Our findings reveal that clast zircons, assumed to preserve magmatic history, and matrix zircons, considered the last igneous remnants in brecciated samples, are not in chemical equilibrium with their surrounding glass. This disequilibrium, coupled with heterogeneous zircon ages, provides compelling evidence for pervasive impact reworking, challenging the assumption that these samples represent primary igneous lithologies. These results underscore the need for a serious re-evaluation of lunar materials. New analytical tools, tailored to each critical lunar lithology, will be essential for this reassessment-such as the Al-in-zircon method employed here for zircon-bearing samples."
+    },
+    {
+      "id": "c6b978c9",
+      "title": "The origin of water in the primitive Moon as revealed by the lunar highlands samples",
+      "year": 2014,
+      "abstract": "The recent discoveries of hydrogen (H) bearing species on the lunar surface and in samples derived from the lunar interior have necessitated a paradigm shift in our understanding of the water inventory of the Moon, which was previously considered to be a \u2018bone-dry\u2019 planetary body. Most sample-based studies have focused on assessing the water contents of the younger mare basalts and pyroclastic glasses, which are partial-melting products of the lunar mantle . In contrast, little attention has been paid to the inventory and source(s) of water in the lunar highlands rocks which are some of the oldest and most pristine materials available for laboratory investigations, and that have the potential to reveal the original history of water in the Earth\u2013Moon system. Here, we report in-situ measurements of hydroxyl (OH) content and H isotopic composition of the mineral apatite from four lunar highlands samples (two norites , a troctolite, and a granite clast) collected during the Apollo missions. Apart from troctolite in which the measured OH contents in apatite are close to our analytical detection limit and its H isotopic composition appears to be severely compromised by secondary processes, we have measured up to \u223c 2200 ppm OH in the granite clast with a weighted average \u03b4 D of \u2030 \u223c \u2212 105 \u00b1 130 \u2030 , and up to \u223c 3400 ppm OH in the two norites (77215 and 78235) with weighted average \u03b4 D values of \u2030 \u2212 281 \u00b1 49 \u2030 and \u2030 \u2212 27 \u00b1 98 \u2030 , respectively. The apatites in the granite clast and the norites are characterised by higher OH contents than have been reported so far for highlands samples, and have H isotopic compositions similar to those of terrestrial materials and some carbonaceous chondrites , providing one of the strongest pieces of evidence yet for a common origin for water in the Earth\u2013Moon system. In addition, the presence of water, of terrestrial affinity, in some samples of the earliest-formed lunar crust suggests that either primordial terrestrial water survived the aftermath of the putative impact-origin of the Moon or water was added to the Earth\u2013Moon system by a common source immediately after the accretion of the Moon."
+    },
+    {
+      "id": "96cb2167",
+      "title": "The Effects of Lunar Dust on Eva Systems During the Apollo Missions",
+      "year": 2013,
+      "abstract": "Mission documents from the six Apollo missions that landed on the lunar surface have been studied in order to catalog the effects of lunar dust on Extra-Vehicular Activity (EVA) systems, primarily the Apollo surface space suit. It was found that the effects could be sorted into nine categories: vision obscuration, false instrument readings, dust coating and contamination, loss of traction, clogging of mechanisms, abrasion, thermal control problems, seal failures, and inhalation and irritation. Although simple dust mitigation measures were sufficient to mitigate some of the problems (i.e., loss of traction) it was found that these measures were ineffective to mitigate many of the more serious problems (i.e., clogging, abrasion, diminished heat rejection). The severity of the dust problems were consistently underestimated by ground tests, indicating a need to develop better simulation facilities and procedures."
+    },
+    {
+      "id": "234ea377",
+      "title": "Helium reservoirs in iron nanoparticles on the lunar surface",
+      "year": 2024,
+      "abstract": "The Moon\u2019s surface is directly exposed to the space environment and subject to alteration by space weathering. One agent of space weathering, the solar wind, enriches the lunar surface with helium. Although we understand how helium is delivered to the Moon, certain aspects of helium concentration processes on the surface remain unknown, such as why impact-generated glass aggregates contain more helium than equally sized soil grains of other types. Here we have analyzed the contents of vesicular iron nanoparticles in lunar impact glasses using aberration-corrected scanning transmission electron microscopy and electron energy loss spectroscopy and show that the nanoparticles contain high concentrations of helium (10-24 atoms/nm 3). The widespread occurrence of vesicular iron nanoparticles among lunar samples suggests that they may be an important helium reservoir. These results also suggest that space weathering of iron-rich minerals plays a role in helium sequestration on the Moon and potentially on other airless bodies."
+    }
+  ],
+  "draft": "The retrieved papers don't give enough evidence.",
+  "bad_citations": [],
+  "feedback": "",
+  "steps": 4,
+  "trace": [
+    {
+      "node": "plan",
+      "output": [
+        "moonlight exposure Rust compile time",
+        "lunar cycle impact software compilation",
+        "moonlight effect Rust build performance"
+      ],
+      "seconds": 1.88
+    },
+    {
+      "node": "search",
+      "output": [
+        "Rock-time (Vol. 4 in the FicSci Series)",
+        "Drawing is a Residue of Time; Rematerializing Images in the Digital Age",
+        "Recent Advancements in Subcellular Proteomics: Growing Impact of Organellar Protein Niches on the Understanding of Cell Biology",
+        "IIoT Cybersecurity Risk Modeling for SCADA Systems",
+        "Quality of Education in Private Higher Institutions in Ethiopia: The Role of Governance",
+        "IgE \u2010Binding Components in Fungi and Parasites: From Infection Severity to Allergy and Allergy Protection: An EAACI Position Paper",
+        "Hinin Taiheiki: The Paupers' Chronicle of Peace",
+        "HobbyLM: A Sparse Mixture-of-Experts Model Family on a Hobby Budget",
+        "Lunar Seismology: A Data and Instrumentation Review",
+        "Pervasive impact modification of pristine lunar clasts",
+        "Lunar Cycle based Cropping Calendar: Indigenous Approach of Biological Insect Pest Management",
+        "The origin of water in the primitive Moon as revealed by the lunar highlands samples",
+        "The Effects of Lunar Dust on Eva Systems During the Apollo Missions",
+        "Helium reservoirs in iron nanoparticles on the lunar surface",
+        "Water in evolved lunar rocks",
+        "Chronometric Investigations of Ancient Lunar Impactites",
+        "Evolutionary versatility of the contractile apparatus: Moonlighting `functions of muscle proteins in non-Muscle tissues",
+        "Against the \u201cMoonlight and Magnolia\u201d myth of the American South. A new materialist approach to the dissonant heritage of slavery in the US: The case of Whitney Plantation in Wallace, LA",
+        "Body Blows: Six Performances",
+        "Typewriters typing typist: a performance history",
+        "Acting the Part: Audience Participation in Performance",
+        "Effect of the environment on life-history traits in Drosophila suzukii",
+        "THAT'S FIERCE: NONHUMAN PASSAGES IN LATINX-AMERICAN POETRY AND PERFORMANCE.",
+        "Effect of mulch physical properties on soil invertebrate communities"
+      ],
+      "seconds": 12.99
+    },
+    {
+      "node": "rank",
+      "output": [
+        "3e39a39a",
+        "abc656db",
+        "bbb92890",
+        "c6b978c9",
+        "96cb2167",
+        "234ea377"
+      ],
+      "seconds": 0.45
+    },
+    {
+      "node": "write",
+      "output": "The retrieved papers don't give enough evidence.",
+      "seconds": 1.96
+    }
+  ],
+  "tokens": 2803,
+  "seconds": 17.3,
+  "verify_on": false
+}

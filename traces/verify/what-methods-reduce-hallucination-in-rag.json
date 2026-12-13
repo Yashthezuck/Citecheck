@@ -1,0 +1,116 @@
+{
+  "question": "What methods reduce hallucination in RAG?",
+  "queries": [
+    "reducing hallucination retrieval augmented generation",
+    "mitigating hallucination RAG methods",
+    "hallucination mitigation large language models retrieval augmented"
+  ],
+  "papers": [
+    {
+      "id": "0824dae3",
+      "title": "Reducing Hallucination in Large Language Models with Retrieval-Augmented Generation: A Review",
+      "year": 2026,
+      "abstract": "Large language models (LLMs) are widely used nowadays, but they often produce false content with high confidence, a problem known as hallucination, which makes their answers unreliable and spreads misinformation. Retrieval-Augmented Generation (RAG), which grounds LLM answers in information retrieved from external sources such as documents, databases or websites, is one of the most common solutions. However, RAG does not fully remove hallucination, because its effectiveness depends on finding reliable information, using it correctly, reasoning accurately, and recognizing when there is not enough evidence to answer. This review examines how RAG reduces hallucination, where it still fails, and which methods improve it. A total of 17 studies published between 2020 and 2026 were selected from Google Scholar and arXiv searches and through snowballing, and compared based on their methods, evidence and limitations. The reviewed studies suggest that RAG can reduce hallucination by providing external evidence, but errors still occur when that information is missing, irrelevant, incorrect or poorly ordered. Improved methods such as Self-RAG, Corrective RAG, Stable-RAG and Graph RAG address some of these errors by enhancing retrieval and checking evidence, yet challenges remain in reasoning, knowing when not to answer, and measuring hallucination. Future research should focus on how RAG selects and uses evidence, how it handles missing or conflicting information, and on reliable ways to measure hallucination."
+    },
+    {
+      "id": "92eed512",
+      "title": "Hallucination Mitigation for Retrieval-Augmented Large Language Models: A Review",
+      "year": 2025,
+      "abstract": "Retrieval-augmented generation (RAG) leverages the strengths of information retrieval and generative models to enhance the handling of real-time and domain-specific knowledge. Despite its advantages, limitations within RAG components may cause hallucinations, or more precisely termed confabulations in generated outputs, driving extensive research to address these limitations and mitigate hallucinations. This review focuses on hallucination in retrieval-augmented large language models (LLMs). We first examine the causes of hallucinations from different sub-tasks in the retrieval and generation phases. Then, we provide a comprehensive overview of corresponding hallucination mitigation techniques, offering a targeted and complete framework for addressing hallucinations in retrieval-augmented LLMs. We also investigate methods to reduce the impact of hallucination through detection and correction. Finally, we discuss promising future research directions for mitigating hallucinations in retrieval-augmented LLMs."
+    },
+    {
+      "id": "2298a442",
+      "title": "Hybrid Retrieval for Hallucination Mitigation in Large Language Models: A Comparative Analysis",
+      "year": "2025",
+      "abstract": "Large Language Models (LLMs) excel in language comprehension and generation but are prone to hallucinations, producing factually incorrect or unsupported outputs. Retrieval Augmented Generation (RAG) systems address this issue by grounding LLM responses with external knowledge. This study evaluates the relationship between retriever effectiveness and hallucination reduction in LLMs using three retrieval approaches: sparse retrieval based on BM25 keyword search, dense retrieval using semantic search with Sentence Transformers, and a proposed hybrid retrieval module. The hybrid module incorporates query expansion and combines the results of sparse and dense retrievers through a dynamically weighted Reciprocal Rank Fusion score. Using the HaluBench dataset, a benchmark for hallucinations in question answering tasks, we assess retrieval performance with metrics such as mean average precision and normalised discounted cumulative gain, focusing on the relevance of the top three retrieved documents. Results show that the hybrid retriever achieves better relevance scores, outperforming both sparse and dense retrievers. Further evaluation of LLM-generated answers against ground truth using metrics such as accuracy, hallucination rate, and rejection rate reveals that the hybrid retriever achieves the highest accuracy on fails, the lowest hallucination rate, and the lowest rejection rate. These findings highlight the hybrid retriever's ability to enhance retrieval relevance, reduce hallucination rates, and improve LLM reliability, emphasising the importance of advanced retrieval techniques in mitigating hallucinations and improving response accuracy."
+    },
+    {
+      "id": "5f532cf6",
+      "title": "Theoretical Foundations and Mitigation of Hallucination in Large Language Models",
+      "year": "2025",
+      "abstract": "Hallucination in Large Language Models (LLMs) refers to the generation of content that is not faithful to the input or the real-world facts. This paper provides a rigorous treatment of hallucination in LLMs, including formal definitions and theoretical analyses. We distinguish between intrinsic and extrinsic hallucinations, and define a \\textit{hallucination risk} for models. We derive bounds on this risk using learning-theoretic frameworks (PAC-Bayes and Rademacher complexity). We then survey detection strategies for hallucinations, such as token-level uncertainty estimation, confidence calibration, and attention alignment checks. On the mitigation side, we discuss approaches including retrieval-augmented generation, hallucination-aware fine-tuning, logit calibration, and the incorporation of fact-verification modules. We propose a unified detection and mitigation workflow, illustrated with a diagram, to integrate these strategies. Finally, we outline evaluation protocols for hallucination, recommending datasets, metrics, and experimental setups to quantify and reduce hallucinations. Our work lays a theoretical foundation and practical guidelines for addressing the crucial challenge of hallucination in LLMs."
+    },
+    {
+      "id": "340601ba",
+      "title": "A Comprehensive Survey of Hallucination Mitigation Techniques in Large Language Models",
+      "year": "2024",
+      "abstract": "As Large Language Models (LLMs) continue to advance in their ability to write human-like text, a key challenge remains around their tendency to hallucinate generating content that appears factual but is ungrounded. This issue of hallucination is arguably the biggest hindrance to safely deploying these powerful LLMs into real-world production systems that impact people's lives. The journey toward widespread adoption of LLMs in practical settings heavily relies on addressing and mitigating hallucinations. Unlike traditional AI systems focused on limited tasks, LLMs have been exposed to vast amounts of online text data during training. While this allows them to display impressive language fluency, it also means they are capable of extrapolating information from the biases in training data, misinterpreting ambiguous prompts, or modifying the information to align superficially with the input. This becomes hugely alarming when we rely on language generation capabilities for sensitive applications, such as summarizing medical records, financial analysis reports, etc. This paper presents a comprehensive survey of over 32 techniques developed to mitigate hallucination in LLMs. Notable among these are Retrieval Augmented Generation (Lewis et al, 2021), Knowledge Retrieval (Varshney et al,2023), CoNLI (Lei et al, 2023), and CoVe (Dhuliawala et al, 2023). Furthermore, we introduce a detailed taxonomy categorizing these methods based on various parameters, such as dataset utilization, common tasks, feedback mechanisms, and retriever types. This classification helps distinguish the diverse approaches specifically designed to tackle hallucination issues in LLMs. Additionally, we analyze the challenges and limitations inherent in these techniques, providing a solid foundation for future research in addressing hallucinations and related phenomena within the realm of LLMs."
+    },
+    {
+      "id": "849403c0",
+      "title": "Mitigating Hallucination in Large Language Models: A Capability-Oriented Survey on RAG, Reasoning, and Agentic Systems",
+      "year": "2025",
+      "abstract": "Hallucination remains one of the key obstacles to the reliable deployment of large language models (LLMs). Although various mitigation approaches have been proposed, existing studies often analyze different technical paradigms independently, lacking a unified perspective to understand the underlying mechanisms of different approaches and their correspondence with different types of hallucinations. This survey adopts a capability enhancement perspective to systematically examine hallucination mitigation approaches, focusing on Retrieval-Augmented Generation (RAG), reasoning enhancement, and their integration within agentic systems. Based on their primary mitigation mechanisms, we categorize hallucinations into knowledge-based hallucinations and logic-based hallucinations, analyze how RAG and reasoning enhancement methods respectively improve knowledge acquisition and reasoning reliability, and further discuss the integration mechanisms of retrieval and reasoning capabilities in Agentic Systems for mitigating composite hallucinations. By considering the applicability, mitigation mechanisms, and limitations of different approaches, this survey establishes a unified analytical framework connecting hallucination types, key capability dimensions, and technical paradigms."
+    }
+  ],
+  "draft": "Retrieval-Augmented Generation (RAG) reduces hallucination by grounding LLM answers in external evidence from sources like documents and databases [0824dae3]. Specific advanced RAG variants such as Self-RAG, Corrective RAG, Stable-RAG, and Graph RAG further mitigate errors by enhancing retrieval processes and checking evidence [0824dae3]. Hybrid retrieval modules that combine sparse and dense retrievers using query expansion and Reciprocal Rank Fusion have been shown to achieve the lowest hallucination rates compared to single-method approaches [2298a442]. Beyond retrieval, mitigation strategies include hallucination-aware fine-tuning, logit calibration, and the incorporation of fact-verification modules [5f532cf6]. Reasoning enhancement methods are also employed to improve logic reliability, addressing logic-based hallucinations that pure retrieval may not solve [849403c0]. Additionally, detection and correction methods are investigated to reduce the impact of hallucinations that still occur within RAG systems [92eed512].",
+  "bad_citations": [],
+  "feedback": "",
+  "steps": 5,
+  "trace": [
+    {
+      "node": "plan",
+      "output": [
+        "reducing hallucination retrieval augmented generation",
+        "mitigating hallucination RAG methods",
+        "hallucination mitigation large language models retrieval augmented"
+      ],
+      "seconds": 0.62
+    },
+    {
+      "node": "search",
+      "output": [
+        "Reducing hallucination in structured outputs via Retrieval-Augmented Generation",
+        "ReRag: A New Architecture for Reducing the Hallucination by Retrieval- Augmented Generation",
+        "Reducing Hallucination in Large Language Models with Retrieval-Augmented Generation: A Review",
+        "Retrieval-Augmented Generation for Reducing Hallucinations in Drug-Related Question Answering Systems",
+        "RAGMail: a cloud-based retrieval-augmented framework for reducing hallucinations in LLM text generation",
+        "An Intelligent Biomedical Retrieval Pipeline for Reducing Hallucination Risk in Retrieval Augmented Generation",
+        "SeaRAG: Reducing Hallucination in Retrieval-Augmented Generation via Statement-Entity Adaptive Ranking",
+        "Reducing Hallucinations in Oncology Question Answering Using Confidence-Gated Retrieval-Augmented Generation",
+        "Mitigating Hallucination on Hallucination in RAG via Ensemble Voting",
+        "Removal of Hallucination on Hallucination: Debate-Augmented RAG",
+        "Hallucination Mitigation for Retrieval-Augmented Large Language Models: A Review",
+        "Stable-RAG: Mitigating Retrieval-Permutation-Induced Hallucinations in Retrieval-Augmented Generation",
+        "LLM Hallucinations in Practical Code Generation: Phenomena, Mechanism, and Mitigation",
+        "FVA-RAG: Falsification-Verification Alignment for Mitigating Sycophantic Hallucinations",
+        "MEGA-RAG: a retrieval-augmented generation framework with multi-evidence guided answer refinement for mitigating hallucinations of LLMs in public health",
+        "Structured Multimodal RAG: Document-Aware Retrieval and Alignment for Hallucination Mitigation",
+        "THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models",
+        "Hybrid Retrieval for Hallucination Mitigation in Large Language Models: A Comparative Analysis",
+        "Mitigating Entity-Level Hallucination in Large Language Models",
+        "Alleviating Hallucination in Large Vision-Language Models with Active Retrieval Augmentation",
+        "Theoretical Foundations and Mitigation of Hallucination in Large Language Models",
+        "A Comprehensive Survey of Hallucination Mitigation Techniques in Large Language Models",
+        "Mitigating Hallucination in Large Language Models: A Capability-Oriented Survey on RAG, Reasoning, and Agentic Systems",
+        "Mitigating Hallucinations in Medical Question Answering on ESC Cardiology Guidelines: Evaluation and Retrieval Optimization"
+      ],
+      "seconds": 26.98
+    },
+    {
+      "node": "rank",
+      "output": [
+        "0824dae3",
+        "92eed512",
+        "2298a442",
+        "5f532cf6",
+        "340601ba",
+        "849403c0"
+      ],
+      "seconds": 0.44
+    },
+    {
+      "node": "write",
+      "output": "Retrieval-Augmented Generation (RAG) reduces hallucination by grounding LLM answers in external evidence from sources like documents and databases [0824dae3]. Specific advanced RAG variants such as Self-RAG, Corrective RAG, Stable-RAG, and Graph RAG further mitigate errors by enhancing retrieval processes and checking evidence [0824dae3]. Hybrid retrieval modules that combine sparse and dense retrievers using query expansion and Reciprocal Rank Fusion have been shown to achieve the lowest hallucination rates compared to single-method approaches [2298a442]. Beyond retrieval, mitigation strategies include hallucination-aware fine-tuning, logit calibration, and the incorporation of fact-verification modules [5f532cf6]. Reasoning enhancement methods are also employed to improve logic reliability, addressing logic-based hallucinations that pure retrieval may not solve [849403c0]. Additionally, detection and correction methods are investigated to reduce the impact of hallucinations that still occur within RAG systems [92eed512].",
+      "seconds": 2.38
+    },
+    {
+      "node": "verify",
+      "output": [],
+      "seconds": 12.18
+    }
+  ],
+  "tokens": 5457,
+  "seconds": 42.6,
+  "verify_on": true
+}

@@ -1,0 +1,128 @@
+{
+  "question": "What are the main off-target risks of CRISPR-Cas9 gene editing?",
+  "queries": [
+    "CRISPR-Cas9 off-target effects",
+    "gene editing specificity risks",
+    "CRISPR unintended mutations"
+  ],
+  "papers": [
+    {
+      "id": "a2159721",
+      "title": "Off-target effects in CRISPR/Cas9 gene editing",
+      "year": 2023,
+      "abstract": "Gene editing stands for the methods to precisely make changes to a specific nucleic acid sequence. With the recent development of the clustered regularly interspaced short palindromic repeats (CRISPR)/Cas9 system, gene editing has become efficient, convenient and programmable, leading to promising translational studies and clinical trials for both genetic and non-genetic diseases. A major concern in the applications of the CRISPR/Cas9 system is about its off-target effects, namely the deposition of unexpected, unwanted, or even adverse alterations to the genome. To date, many methods have been developed to nominate or detect the off-target sites of CRISPR/Cas9, which laid the basis for the successful upgrades of CRISPR/Cas9 derivatives with enhanced precision. In this review, we summarize these technological advancements and discuss about the current challenges in the management of off-target effects for future gene therapy."
+    },
+    {
+      "id": "daf565dd",
+      "title": "How to Mitigate CRISPR-Cas9 Off-Target Effects: Evaluation of Current Detection, Prediction, and Mitigation Strategies",
+      "year": 2026,
+      "abstract": "One of the most efficient and powerful genome-editing instruments, CRISPR-Cas9 represents a high promise in treating disease and examining the genome. Nevertheless, its clinical translation is limited by off-target effects that cause harmful genomic mutations and potentially fatal safety issues. This review provides a thorough overview of the current state of knowledge on off-target causes, detection and prediction methods, and mitigation strategies. MAIN REASONSThese include mismatch tolerance of Cas9-gRNA and sustained expression associated with some delivery methods. Finally, the detection and prediction tools based on representative approaches such as GUIDE-seq, CIRCLE-seq, Cas-OFFinder and DeepCRISPR are evaluated and their advantages and limitations are listed. The mitigation strategies such as sgRNA engineering, Cas9 protein engineering and transient delivery systems are also discussed. The study argues that the data mentioned above only measures an important first step, and that the realization of clinically relevant detection models that reliably mimic in vivo conditions is critical to screening safety. This review integrates these dimensions, so as to offer a clear framework for controlling when, where and how. Integrating these dimensions allows this review to provide a clear framework for controlling when, where and how CRISPR-Cas9-mediated alterations occur afford systemic implementation strategies that improve the safety of CRISPR-Cas9 applications."
+    },
+    {
+      "id": "16ccd386",
+      "title": "Off-target Effects in CRISPR/Cas9-mediated Genome Engineering",
+      "year": 2015,
+      "abstract": "CRISPR/Cas9 is a versatile genome-editing technology that is widely used for studying the functionality of genetic elements, creating genetically modified organisms as well as preclinical research of genetic disorders. However, the high frequency of off-target activity (\u226550%)-RGEN (RNA-guided endonuclease)-induced mutations at sites other than the intended on-target site-is one major concern, especially for therapeutic and clinical applications. Here, we review the basic mechanisms underlying off-target cutting in the CRISPR/Cas9 system, methods for detecting off-target mutations, and strategies for minimizing off-target cleavage. The improvement off-target specificity in the CRISPR/Cas9 system will provide solid genotype-phenotype correlations, and thus enable faithful interpretation of genome-editing data, which will certainly facilitate the basic and clinical application of this technology."
+    },
+    {
+      "id": "e5f2b6da",
+      "title": "The technical risks of human gene editing",
+      "year": 2019,
+      "abstract": "A recent report from Dr He Jiankui concerning the birth of twin girls harbouring mutations engineered by CRISPR/Cas nucleases has been met with international condemnation. Beside the serious ethical concerns, there are known technical risks associated with CRISPR/Cas gene editing which further raise questions about how these events could have been allowed to occur. Numerous studies have reported unexpected genomic mutation and mosaicism following the use of CRISPR/Cas nucleases, and it is currently unclear how prevalent these disadvantageous events are and how robust and sensitive the strategies to detect these unwanted events may be. Although Dr Jiankui's study appears to have involved certain checks to ascertain these risks, the decision to implant the manipulated embryos, given these unknowns, must nonetheless be considered reckless. Here I review the technical concerns surrounding genome editing and consider the available data from Dr Jiankui in this context. Although the data remains unpublished, preventing a thorough assessment of what was performed, it seems clear that the rationale behind the undertaking was seriously flawed; the procedures involved substantial technical risks which, when added to the serious ethical concerns, fully justify the widespread criticism that the events have received."
+    },
+    {
+      "id": "b2a7f464",
+      "title": "Diverse unintended on-target mutations induced by zygote genome-editing using CRISPR/Cas9 system",
+      "year": 2021,
+      "abstract": "With the advent of the CRISPR/Cas9 system, genome editing in various fields is advancing. Unintended mutation in off-target regions is a major problem of genome editing using the CRISPR/Cas9 system, and it is being reviewed. However, we found a high frequency and various unintended mutations in the \u201con-target\u201d region when we generated a \u201cknock-in\u201d mouse with point mutation using this technique to develop a supernumerary rib model. Additionally, an inserted sequence of unknown origin was observed. Furthermore, these mutations were transferred to the next generation, even if tandem knock-in or large deletions occurred. These strongly suggest that a proper selection that meets the purpose is essential when considering the safety of foods and medicines using the genome-editing technology."
+    },
+    {
+      "id": "e66fba23",
+      "title": "A large CRISPR-induced bystander mutation causes immune dysregulation",
+      "year": 2019,
+      "abstract": "A persistent concern with CRISPR-Cas9 gene editing has been the potential to generate mutations at off-target genomic sites. While CRISPR-engineering mice to delete a ~360 bp intronic enhancer, here we discovered a founder line that had marked immune dysregulation caused by a 24 kb tandem duplication of the sequence adjacent to the on-target deletion. Our results suggest unintended repair of on-target genomic cuts can cause pathogenic \"bystander\" mutations that escape detection by routine targeted genotyping assays."
+    }
+  ],
+  "draft": "The primary off-target risk of CRISPR-Cas9 is the deposition of unexpected, unwanted, or adverse alterations to the genome at sites other than the intended target [a2159721]. These off-target effects can cause harmful genomic mutations and potentially fatal safety issues, which limit the clinical translation of the technology [daf565dd]. A major mechanistic cause of these errors is the mismatch tolerance of the Cas9-gRNA complex, often exacerbated by sustained expression from certain delivery methods [daf565dd]. Additionally, the high frequency of off-target activity, which can exceed 50%, poses a significant concern for therapeutic and clinical applications [16ccd386]. Beyond off-target sites, unintended mutations can also occur within the on-target region, including large deletions or insertions of unknown origin that may be transferred to subsequent generations [b2a7f464]. Such unintended repair events can result in pathogenic \"bystander\" mutations, such as large tandem duplications, that escape detection by routine targeted genotyping assays [e66fba23].",
+  "bad_citations": [],
+  "feedback": "",
+  "steps": 7,
+  "trace": [
+    {
+      "node": "plan",
+      "output": [
+        "CRISPR-Cas9 off-target effects",
+        "gene editing specificity risks",
+        "CRISPR unintended mutations"
+      ],
+      "seconds": 0.2
+    },
+    {
+      "node": "search",
+      "output": [
+        "Machine Learning-Driven Prediction of CRISPR-Cas9 Off-Target Effects and Mechanistic Insights",
+        "Predicting CRISPR-Cas9 off-target effects in human primary cells using bidirectional LSTM with BERT embedding",
+        "Off-target effects in CRISPR/Cas9 gene editing",
+        "How to Mitigate CRISPR-Cas9 Off-Target Effects: Evaluation of Current Detection, Prediction, and Mitigation Strategies",
+        "A systematic review and meta-analysis of CRISPR-Cas9 off-target effects in models of blood-related genetic diseases",
+        "Genetic evaluation of CRISPR-Cas9 off-target effects from deleterious mutations on Drosophila male single X chromosome",
+        "Capsule Network-Based Hybrid Deep Learning Model for Efficient Prediction of CRISPR-Cas9 Off-Target Effects",
+        "Off-target Effects in CRISPR/Cas9-mediated Genome Engineering",
+        "Evaluation of gene editing strategies based on CRISPR/Cas9 to study specific alleles of LGALS3 associated with the risk of papillary thyroid carcinoma",
+        "Revisiting Risk Governance of GM Plants: The Need to Consider New and Emerging Gene-Editing Techniques",
+        "Various Aspects of a Gene Editing System\u2014CRISPR\u2013Cas9",
+        "The Risks and Ethics of Human Gene Editing",
+        "Obligatory metabolomic profiling of gene\u2010edited crops is risk disproportionate",
+        "mRNA editing of the Alzheimer\u2019s risk gene APOE",
+        "The technical risks of human gene editing",
+        "Editorial: Mutation-Specific Gene Editing for Blood Disorders",
+        "Precise CRISPR-Cas\u2013mediated gene repair with minimal off-target and unintended on-target mutations in human hematopoietic stem cells",
+        "Diverse unintended on-target mutations induced by zygote genome-editing using CRISPR/Cas9 system",
+        "CRISPR-Cas9-assisted genome editing in E. coli elevates the frequency of unintended mutations",
+        "A large CRISPR-induced bystander mutation causes immune dysregulation",
+        "Hallmarks of cancer: The CRISPR generation",
+        "CRISPR GENOME SURGERY IN THE RETINA IN LIGHT OF OFF-TARGETING",
+        "Unexpected Mutations by CRISPR-Cas9 CTG Repeat Excision in Myotonic Dystrophy and Use of CRISPR Interference as an Alternative Approach",
+        "Genome editing in potato via CRISPR\u2010Cas9 ribonucleoprotein delivery"
+      ],
+      "seconds": 16.47
+    },
+    {
+      "node": "rank",
+      "output": [
+        "a2159721",
+        "daf565dd",
+        "16ccd386",
+        "e5f2b6da",
+        "b2a7f464",
+        "e66fba23"
+      ],
+      "seconds": 0.48
+    },
+    {
+      "node": "write",
+      "output": "The primary off-target risk of CRISPR-Cas9 is the deposition of unexpected, unwanted, or adverse alterations to the genome at sites other than the intended target [a2159721]. These off-target effects can cause harmful genomic mutations and potentially fatal safety issues, which significantly limit the clinical translation of the technology [daf565dd]. A major mechanistic cause of these errors is the mismatch tolerance of the Cas9-gRNA complex, often exacerbated by sustained expression from certain delivery methods [daf565dd]. In addition to off-target sites, unintended mutations can occur within the on-target region, including large deletions or insertions of unknown origin that may be transferred to subsequent generations [b2a7f464]. Unintended repair of on-target cuts can also result in pathogenic \"bystander\" mutations, such as large tandem duplications, which can lead to conditions like immune dysregulation [e66fba23]. These unexpected genomic mutations and mosaicism events are difficult to detect with current strategies, raising significant concerns about the robustness of safety screening [e5f2b6da].",
+      "seconds": 3.43
+    },
+    {
+      "node": "verify",
+      "output": [
+        "[e5f2b6da] does not support: \"These unexpected genomic mutations and mosaicism events are difficult to detect with current strategies, raising significant concerns about the robustness of safety screening [e5f2b6da].\" -> FAIL\nThe abstract states that it is \"currently unclear\" how robust and sensitive the detection strategies are, whereas the sentence definitively claims that the events are \"difficult to detect\" and that this raises concerns about the \"robustness\" of the screening, which is a stronger and more specific assertion than the abstract's expression of uncertainty."
+      ],
+      "seconds": 15.33
+    },
+    {
+      "node": "write",
+      "output": "The primary off-target risk of CRISPR-Cas9 is the deposition of unexpected, unwanted, or adverse alterations to the genome at sites other than the intended target [a2159721]. These off-target effects can cause harmful genomic mutations and potentially fatal safety issues, which limit the clinical translation of the technology [daf565dd]. A major mechanistic cause of these errors is the mismatch tolerance of the Cas9-gRNA complex, often exacerbated by sustained expression from certain delivery methods [daf565dd]. Additionally, the high frequency of off-target activity, which can exceed 50%, poses a significant concern for therapeutic and clinical applications [16ccd386]. Beyond off-target sites, unintended mutations can also occur within the on-target region, including large deletions or insertions of unknown origin that may be transferred to subsequent generations [b2a7f464]. Such unintended repair events can result in pathogenic \"bystander\" mutations, such as large tandem duplications, that escape detection by routine targeted genotyping assays [e66fba23].",
+      "seconds": 13.96
+    },
+    {
+      "node": "verify",
+      "output": [],
+      "seconds": 15.26
+    }
+  ],
+  "tokens": 8600,
+  "seconds": 65.2,
+  "verify_on": true
+}
